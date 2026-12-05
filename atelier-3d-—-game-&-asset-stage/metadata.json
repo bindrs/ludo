@@ -1,0 +1,6 @@
+{
+  "name": "Atelier 3D — Game & Asset Stage",
+  "description": "A Three.js 3D game engine foundation with studio PBR lighting, damped camera controls, and live asset staging for GLB models, textures, and audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
